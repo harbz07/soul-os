@@ -155,7 +155,7 @@ npx wrangler deploy --dry-run --config apps/siddartha/wrangler.toml
 python tools/smoke_check_external_memory.py
 
 # Run the hosted-to-local memory sync
-python tools/mem0-sync/hosted_to_local_sync.py
+python tools/mem0-sync/hosted_to_local_sync.py --dry-run
 ```
 
 Check app-specific README files for additional routes and setup details.
