@@ -78,9 +78,9 @@ KV-style bindings for mailbox and campfire state.
 Apply the migration with Wrangler:
 
 ```bash
-npx wrangler d1 execute soul-os-cognitive-db \
+npx wrangler d1 migrations apply soul-os-cognitive-db \
   --remote \
-  --file=apps/siddartha/migrations/0001_initial.sql
+  --config apps/siddartha/wrangler.toml
 ```
 
 No separate D1 migration workflow is currently present; apply the migration
